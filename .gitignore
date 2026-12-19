@@ -1,0 +1,39 @@
+﻿# Gradle
+.gradle/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+
+# Local configuration
+local.properties
+
+# Generated files
+.cxx/
+.externalNativeBuild/
+captures/
+**/kspCaches/
+**/generated/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.tmp
+*~
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Signing keys and secrets
+*.jks
+*.keystore
+secrets.properties
+.env
+.env.*
+!.env.example
